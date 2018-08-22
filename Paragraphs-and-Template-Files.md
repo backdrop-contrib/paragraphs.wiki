@@ -6,4 +6,5 @@
 
 [Source: Mattbarnes](https://www.drupal.org/project/paragraphs/issues/2853313#comment-11947211)
 
-[Default template files](https://github.com/backdrop-contrib/paragraphs/tree/1.x-1.x/theme)
+ - If you are having trouble finding the right filename for your template file, turn on "Theme debug" in the `devel` module and view the source code around where the Paragraph bundle is displayed. It should show you a variety of options for filenames.
+ - Reference: [default template files](https://github.com/backdrop-contrib/paragraphs/tree/1.x-1.x/theme)
