@@ -8,4 +8,5 @@ If you want to access individual fields from a Paragraph bundle in a View, you n
 
 ![Paragraphs & Views (Backdrop CMS)](https://user-images.githubusercontent.com/871421/43086230-7ce455a0-8e62-11e8-809b-640a28008f93.jpg)
 
-**Please note: ** You can add Paragraph bundles directly to a View, and specify a display mode in the settings. The above is only needed if you want to access the fields directly.
+## Please note: 
+You can add Paragraph bundles directly to a View, and specify a display mode in the settings. The above is only needed if you want to access the fields directly.
