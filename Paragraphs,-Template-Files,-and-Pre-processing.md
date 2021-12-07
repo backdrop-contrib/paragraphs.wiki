@@ -11,19 +11,4 @@
 
 ## Pre-processing
 
-Paragraphs uses Entity Plus. As @argiepiano [notes](https://github.com/backdrop-contrib/paragraphs/issues/91#issuecomment-986095491):
-
-> Preprocessing in Entity Plus is confusing. One would logically assume that the following preprocess hook would work: `template_preprocess_paragraphs_item`. But no. These preprocessing functions never get called (I suffered through this issue a few times myself!) ... [Y]ou must use `hook_preprocess_entity_plus` and use if statements to check that you are preprocessing the right template/entity. Eventually this may be something we could fix within Entity Plus.
-
-For example:
-
-```
-/**
- * Implements hook_preprocess_HOOK().
- */
-function MODULE_preprocess_entity_plus(&$variables) {
-  if ($variables['entity_type'] == 'paragraphs_item') {
-    // Do stuff.
-  }
-}
-```
+Paragraphs item pre-processing can be reliably done with `template_preprocess_paragraphs_item()` thanks to the good work of @argiepiano.
