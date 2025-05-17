@@ -17,3 +17,8 @@ While in heavy development and before the feature is released, work is being don
  - download and test that branch, 
  - file issues (prefix the issue title with `[LP] ` please), and 
  - file PRs to that same branch.
+
+Alternatively, you can download the branch directly into a website using the `bee` command:
+```bash
+bee dl paragraphs:branch:1.x-layout-paragraphs
+```
