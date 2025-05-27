@@ -20,5 +20,5 @@ While in heavy development and before the feature is released, work is being don
 
 Alternatively, you can download the branch directly into a website using the `bee` command:
 ```bash
-bee dl paragraphs:branch:1.x-layout-paragraphs
+bee dl paragraphs:branch:2.x-layout-paragraphs
 ```
