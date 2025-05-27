@@ -1,3 +1,9 @@
+## Features in Development
+
+If you're here to help test upcoming new features, you're probably looking for:
+  - [Paragraphs Library wiki](https://github.com/backdrop-contrib/paragraphs/wiki/Paragraphs-Library)
+  - [Layout Paragraphs wiki](https://github.com/backdrop-contrib/paragraphs/wiki/Layout-Paragraphs)
+
 ## Basic Instructions
 
 ### 1. Create a Paragraph Bundle: 
