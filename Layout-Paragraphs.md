@@ -15,7 +15,7 @@ At a minimum you will need to be testing with that PR pulled locally. If you are
 While in heavy development and before the feature is released, work is being done on the [1.x-layout-paragraphs](https://github.com/backdrop-contrib/paragraphs/tree/1.x-layout-paragraphs) branch in this repo. That means that you are invited to: 
 
  - download and test that branch, 
- - file issues (add the `Layout Paragraphs` label please), and 
+ - file issues (add the [Layout Paragraphs](https://github.com/backdrop-contrib/paragraphs/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Layout%20Paragraphs%22) label please), and 
  - file PRs to that same branch.
 
 Alternatively, you can download the branch directly into a website using the `bee` command:
