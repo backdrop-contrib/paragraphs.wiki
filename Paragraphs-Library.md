@@ -1,0 +1,1 @@
+Paragraphs were designed by intention to be tied to a particular "host entity" (e.g. a page of content, a taxonomy term, a user, etc.) But there are times when it can be useful to be able to reuse a Paragraph across entities. For this case, the "Paragraphs Library" submodule will allow the creation of a "Paragraphs library item" that is added by reference in content.
