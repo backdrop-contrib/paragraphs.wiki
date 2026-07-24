@@ -8,4 +8,4 @@ You will need to be using Backdrop `1.34.x` or greater.
 
 ## Layout Paragraphs Code
 
-A [pre-release of Paragraphs 2.0](https://github.com/backdrop-contrib/paragraphs/releases/tag/1.x-2.0.0-alpha) is available to help make testing and feedback easier.
+A [pre-release of Paragraphs 2.0](https://github.com/backdrop-contrib/paragraphs/releases) is available to help make testing and feedback easier.
