@@ -2,23 +2,10 @@ Layout Paragraphs are a feature in active development. For background, you may w
 
 I'm hoping to get a whole variety of contributors, testers, and new energy to help propel this forward from here.
 
-## Dependency on core PR
+## Dependency on core version
 
-Right now the functionality depends on a PR that is open for core:
-
- - [Allow to specify a Layout template type](https://github.com/backdrop/backdrop-issues/issues/6808)
-
-At a minimum you will need to be testing with that PR pulled locally. If you are able, it would also be great to get additional eyes on that PR to see if it can be cleaned up, improved, and eventually merged into core before a formal release of Layout Paragraphs.
+You will need to be using Backdrop `1.34.x` or greater.
 
 ## Layout Paragraphs Code
 
-While in heavy development and before the feature is released, work is being done on the [2.x-layout-paragraphs](https://github.com/backdrop-contrib/paragraphs/tree/2.x-layout-paragraphs) branch in this repo. That means that you are invited to: 
-
- - download and test that branch, 
- - file issues (add the [Layout Paragraphs](https://github.com/backdrop-contrib/paragraphs/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Layout%20Paragraphs%22) label please), and 
- - file PRs to that same branch.
-
-Alternatively, you can download the branch directly into a website using the `bee` command:
-```bash
-bee dl paragraphs:branch:2.x-layout-paragraphs
-```
+A [pre-release of Paragraphs 2.0](https://github.com/backdrop-contrib/paragraphs/releases/tag/1.x-2.0.0-alpha) is available to help make testing and feedback easier.
